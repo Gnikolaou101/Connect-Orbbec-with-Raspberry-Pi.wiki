@@ -1,0 +1,1 @@
+We will use raspberry pi with https://learn.adafruit.com/pibeacon-ibeacon-with-a-raspberry-pi module.
